@@ -2,6 +2,11 @@
 
 [日本語](README.ja.md)
 
+> [!IMPORTANT]
+> This repository's features have been migrated to [DropPin](https://github.com/【nur-ieren/DropPin】).
+>
+> This repository is retained for migration and reference purposes.
+
 A Unity Editor shortcut for opening lilAvatarUtils with a selected GameObject.
 
 ## Concept
