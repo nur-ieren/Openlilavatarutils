@@ -3,7 +3,7 @@
 [English](README.md)
 
 > [!IMPORTANT]
-> 本リポジトリの機能は、[DropPin](https://github.com/【ユーザー名／リポジトリ名】)へ移行しました。
+> 本リポジトリの機能は、[DropPin](https://github.com/nur-ieren/DropPin)へ移行しました。
 >
 > このリポジトリは移行案内および参照用として残されています。
 
