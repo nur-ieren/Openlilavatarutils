@@ -2,6 +2,11 @@
 
 [English](README.md)
 
+> [!IMPORTANT]
+> 本リポジトリの機能は、[DropPin](https://github.com/【ユーザー名／リポジトリ名】)へ移行しました。
+>
+> このリポジトリは移行案内および参照用として残されています。
+
 選択したGameObjectを指定した状態で、lilAvatarUtilsを開くためのUnity Editor用ショートカットです。
 
 ## コンセプト
